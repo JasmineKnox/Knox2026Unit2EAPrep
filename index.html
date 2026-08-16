@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legal Studies: Civil Casefile</title>
+  <meta name="description" content="Year 11 Queensland Legal Studies Unit 2 study game for Practice EA preparation." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-lockup">
+      <div class="brand-kicker">MRS KNOX TEACHES / LEGAL STUDIES</div>
+      <h1>LEGAL STUDIES: <span>CIVIL CASEFILE</span></h1>
+      <p>Year 11 Unit 2 · Practice EA revision</p>
+    </div>
+    <div class="status-strip" aria-label="Progress summary">
+      <div><span class="label">XP</span><strong id="xpDisplay">0</strong></div>
+      <div><span class="label">Rank</span><strong id="rankDisplay">Rookie</strong></div>
+      <div><span class="label">Streak</span><strong id="streakDisplay">0</strong></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero-grid">
+        <div class="hero-copy card emphasis">
+          <p class="eyebrow">CASE FILE 11.2</p>
+          <h2>Can you prove you are exam-ready?</h2>
+          <p>This game targets the knowledge and thinking demanded by the Practice EA: civil law foundations, ADR, negligence, contracts, misrepresentation, ombudsmen and stimulus-based analysis/evaluation.</p>
+          <div class="golden-formula">
+            <span>ISSUE</span><b>→</b><span>LAW</span><b>→</b><span>APPLICATION</span><b>→</b><span>CONSEQUENCE</span><b>→</b><span>EVALUATION</span>
+          </div>
+        </div>
+        <div class="case-stamp" aria-hidden="true">
+          <div class="stamp-inner">UNIT 2<br><strong>CASEFILE</strong><br>OPEN</div>
+        </div>
+      </div>
+
+      <div class="mode-grid">
+        <button class="mode-card" data-screen="recall">
+          <span class="mode-number">01</span><span class="mode-title">Rapid Recall</span>
+          <span class="mode-desc">Fast multiple-choice retrieval with legal-language upgrades.</span>
+        </button>
+        <button class="mode-card" data-screen="sort">
+          <span class="mode-number">02</span><span class="mode-title">Sort the File</span>
+          <span class="mode-desc">Classify concepts, processes and exam cognition.</span>
+        </button>
+        <button class="mode-card" data-screen="contract">
+          <span class="mode-number">03</span><span class="mode-title">Contract Builder</span>
+          <span class="mode-desc">Decide whether agreements survive the validity check.</span>
+        </button>
+        <button class="mode-card" data-screen="negligence">
+          <span class="mode-number">04</span><span class="mode-title">Negligence Lab</span>
+          <span class="mode-desc">Move through duty, breach, causation and defences.</span>
+        </button>
+        <button class="mode-card boss" data-screen="boss">
+          <span class="mode-number">05</span><span class="mode-title">Boss Battle</span>
+          <span class="mode-desc">Unseen stimulus: nature/scope → viewpoints → alternatives → recommendation.</span>
+        </button>
+        <button class="mode-card" data-screen="progress">
+          <span class="mode-number">06</span><span class="mode-title">Evidence Locker</span>
+          <span class="mode-desc">See mastery, XP and what needs another pass.</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="recall" class="screen game-screen">
+      <button class="back-btn">← Casefile</button>
+      <div class="section-heading"><p class="eyebrow">ROUND 01</p><h2>Rapid Recall</h2><p>10 random questions. First-try accuracy earns bonus XP.</p></div>
+      <div class="game-panel card" id="recallPanel"></div>
+    </section>
+
+    <section id="sort" class="screen game-screen">
+      <button class="back-btn">← Casefile</button>
+      <div class="section-heading"><p class="eyebrow">ROUND 02</p><h2>Sort the File</h2><p>Drag-free: choose the correct category for each evidence card.</p></div>
+      <div class="game-panel card" id="sortPanel"></div>
+    </section>
+
+    <section id="contract" class="screen game-screen">
+      <button class="back-btn">← Casefile</button>
+      <div class="section-heading"><p class="eyebrow">ROUND 03</p><h2>Contract Builder</h2><p>Interrogate the facts. Is there a contract problem — and what kind?</p></div>
+      <div class="game-panel card" id="contractPanel"></div>
+    </section>
+
+    <section id="negligence" class="screen game-screen">
+      <button class="back-btn">← Casefile</button>
+      <div class="section-heading"><p class="eyebrow">ROUND 04</p><h2>Negligence Lab</h2><p>An injury is not automatically negligence. Test legal responsibility.</p></div>
+      <div class="game-panel card" id="negligencePanel"></div>
+    </section>
+
+    <section id="boss" class="screen game-screen">
+      <button class="back-btn">← Casefile</button>
+      <div class="section-heading"><p class="eyebrow">FINAL ROUND</p><h2>Boss Battle: The Repair Tribunal</h2><p>Use unseen stimulus to build a full Legal Studies response.</p></div>
+      <div class="game-panel card" id="bossPanel"></div>
+    </section>
+
+    <section id="progress" class="screen game-screen">
+      <button class="back-btn">← Casefile</button>
+      <div class="section-heading"><p class="eyebrow">EVIDENCE LOCKER</p><h2>Your Progress</h2><p>Stored only on this device.</p></div>
+      <div class="game-panel card" id="progressPanel"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Independent classroom revision resource · Not an official QCAA product</span>
+    <strong>Created by Mrs Knox</strong>
+  </footer>
+
+  <script src="data/game-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
