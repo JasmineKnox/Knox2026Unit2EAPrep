@@ -25,88 +25,47 @@
     <section id="home" class="screen active">
       <div class="hero-grid">
         <div class="hero-copy card emphasis">
-          <p class="eyebrow">CASE FILE 11.2</p>
+          <p class="eyebrow">CASE FILE 11.2 · V2</p>
           <h2>Can you prove you are exam-ready?</h2>
-          <p>This game targets the knowledge and thinking demanded by the Practice EA: civil law foundations, ADR, negligence, contracts, misrepresentation, ombudsmen and stimulus-based analysis/evaluation.</p>
-          <div class="golden-formula">
-            <span>ISSUE</span><b>→</b><span>LAW</span><b>→</b><span>APPLICATION</span><b>→</b><span>CONSEQUENCE</span><b>→</b><span>EVALUATION</span>
-          </div>
+          <p>Build legal knowledge, then use it under pressure. Earn XP, unlock casefiles and clear Boss Battles using the same reasoning moves demanded by the Practice EA.</p>
+          <div class="golden-formula"><span>ISSUE</span><b>→</b><span>LAW</span><b>→</b><span>APPLICATION</span><b>→</b><span>CONSEQUENCE</span><b>→</b><span>EVALUATION</span></div>
         </div>
-        <div class="case-stamp" aria-hidden="true">
-          <div class="stamp-inner">UNIT 2<br><strong>CASEFILE</strong><br>OPEN</div>
-        </div>
+        <div class="case-stamp" aria-hidden="true"><div class="stamp-inner">UNIT 2<br><strong>CASEFILE</strong><br>OPEN</div></div>
       </div>
 
-      <div class="mode-grid">
-        <button class="mode-card" data-screen="recall">
-          <span class="mode-number">01</span><span class="mode-title">Rapid Recall</span>
-          <span class="mode-desc">Fast multiple-choice retrieval with legal-language upgrades.</span>
-        </button>
-        <button class="mode-card" data-screen="sort">
-          <span class="mode-number">02</span><span class="mode-title">Sort the File</span>
-          <span class="mode-desc">Classify concepts, processes and exam cognition.</span>
-        </button>
-        <button class="mode-card" data-screen="contract">
-          <span class="mode-number">03</span><span class="mode-title">Contract Builder</span>
-          <span class="mode-desc">Decide whether agreements survive the validity check.</span>
-        </button>
-        <button class="mode-card" data-screen="negligence">
-          <span class="mode-number">04</span><span class="mode-title">Negligence Lab</span>
-          <span class="mode-desc">Move through duty, breach, causation and defences.</span>
-        </button>
-        <button class="mode-card boss" data-screen="boss">
-          <span class="mode-number">05</span><span class="mode-title">Boss Battle</span>
-          <span class="mode-desc">Unseen stimulus: nature/scope → viewpoints → alternatives → recommendation.</span>
-        </button>
-        <button class="mode-card" data-screen="progress">
-          <span class="mode-number">06</span><span class="mode-title">Evidence Locker</span>
-          <span class="mode-desc">See mastery, XP and what needs another pass.</span>
-        </button>
+      <section class="control-deck card" aria-label="Difficulty selection">
+        <div>
+          <p class="eyebrow">CHOOSE YOUR LEVEL</p>
+          <h3>Difficulty</h3>
+          <p id="difficultyBlurb">Rookie gives more time and lighter pressure.</p>
+        </div>
+        <div class="difficulty-row" id="difficultyRow">
+          <button data-difficulty="rookie">Rookie</button>
+          <button data-difficulty="practitioner">Practitioner</button>
+          <button data-difficulty="barrister">Barrister</button>
+          <button data-difficulty="justice">Justice</button>
+        </div>
+      </section>
+
+      <div class="mode-grid" id="modeGrid">
+        <button class="mode-card" data-screen="recall" data-mode="recall"><span class="case-status"></span><span class="mode-number">01</span><span class="mode-title">Rapid Recall</span><span class="mode-desc">Timed retrieval with lives, legal-language upgrades and bonus XP.</span></button>
+        <button class="mode-card" data-screen="sort" data-mode="sort"><span class="case-status"></span><span class="mode-number">02</span><span class="mode-title">Sort the File</span><span class="mode-desc">Classify concepts, ADR roles and exam cognition.</span></button>
+        <button class="mode-card" data-screen="contract" data-mode="contract"><span class="case-status"></span><span class="mode-number">03</span><span class="mode-title">Contract Builder</span><span class="mode-desc">Interrogate offer, acceptance, consideration and genuine consent.</span></button>
+        <button class="mode-card" data-screen="negligence" data-mode="negligence"><span class="case-status"></span><span class="mode-number">04</span><span class="mode-title">Negligence Lab</span><span class="mode-desc">Test duty, breach, causation, damage and responsibility.</span></button>
+        <button class="mode-card boss" data-screen="boss" data-mode="boss"><span class="case-status"></span><span class="mode-number">05</span><span class="mode-title">Boss Battles</span><span class="mode-desc">Three unseen stimuli: analyse, evaluate and recommend.</span></button>
+        <button class="mode-card" data-screen="progress" data-mode="progress"><span class="case-status open">OPEN</span><span class="mode-number">06</span><span class="mode-title">Evidence Locker</span><span class="mode-desc">Diagnostics, achievements, mastery and your recommended next move.</span></button>
       </div>
     </section>
 
-    <section id="recall" class="screen game-screen">
-      <button class="back-btn">← Casefile</button>
-      <div class="section-heading"><p class="eyebrow">ROUND 01</p><h2>Rapid Recall</h2><p>10 random questions. First-try accuracy earns bonus XP.</p></div>
-      <div class="game-panel card" id="recallPanel"></div>
-    </section>
-
-    <section id="sort" class="screen game-screen">
-      <button class="back-btn">← Casefile</button>
-      <div class="section-heading"><p class="eyebrow">ROUND 02</p><h2>Sort the File</h2><p>Drag-free: choose the correct category for each evidence card.</p></div>
-      <div class="game-panel card" id="sortPanel"></div>
-    </section>
-
-    <section id="contract" class="screen game-screen">
-      <button class="back-btn">← Casefile</button>
-      <div class="section-heading"><p class="eyebrow">ROUND 03</p><h2>Contract Builder</h2><p>Interrogate the facts. Is there a contract problem — and what kind?</p></div>
-      <div class="game-panel card" id="contractPanel"></div>
-    </section>
-
-    <section id="negligence" class="screen game-screen">
-      <button class="back-btn">← Casefile</button>
-      <div class="section-heading"><p class="eyebrow">ROUND 04</p><h2>Negligence Lab</h2><p>An injury is not automatically negligence. Test legal responsibility.</p></div>
-      <div class="game-panel card" id="negligencePanel"></div>
-    </section>
-
-    <section id="boss" class="screen game-screen">
-      <button class="back-btn">← Casefile</button>
-      <div class="section-heading"><p class="eyebrow">FINAL ROUND</p><h2>Boss Battle: The Repair Tribunal</h2><p>Use unseen stimulus to build a full Legal Studies response.</p></div>
-      <div class="game-panel card" id="bossPanel"></div>
-    </section>
-
-    <section id="progress" class="screen game-screen">
-      <button class="back-btn">← Casefile</button>
-      <div class="section-heading"><p class="eyebrow">EVIDENCE LOCKER</p><h2>Your Progress</h2><p>Stored only on this device.</p></div>
-      <div class="game-panel card" id="progressPanel"></div>
-    </section>
+    <section id="recall" class="screen game-screen"><button class="back-btn">← Casefile</button><div class="section-heading"><p class="eyebrow">ROUND 01</p><h2>Rapid Recall</h2><p>Answer before time or lives run out. First-try accuracy earns bonus XP.</p></div><div class="game-panel card" id="recallPanel"></div></section>
+    <section id="sort" class="screen game-screen"><button class="back-btn">← Casefile</button><div class="section-heading"><p class="eyebrow">ROUND 02</p><h2>Sort the File</h2><p>Choose the category, then explain why the classification fits.</p></div><div class="game-panel card" id="sortPanel"></div></section>
+    <section id="contract" class="screen game-screen"><button class="back-btn">← Casefile</button><div class="section-heading"><p class="eyebrow">ROUND 03</p><h2>Contract Builder</h2><p>Validity first. Breach later. Find the legal problem in the facts.</p></div><div class="game-panel card" id="contractPanel"></div></section>
+    <section id="negligence" class="screen game-screen"><button class="back-btn">← Casefile</button><div class="section-heading"><p class="eyebrow">ROUND 04</p><h2>Negligence Lab</h2><p>An injury is not automatically negligence. Test legal responsibility.</p></div><div class="game-panel card" id="negligencePanel"></div></section>
+    <section id="boss" class="screen game-screen"><button class="back-btn">← Casefile</button><div class="section-heading"><p class="eyebrow">FINAL ROUND</p><h2>Boss Battles</h2><p>Choose an unseen casefile and build the full response chain.</p></div><div class="game-panel card" id="bossPanel"></div></section>
+    <section id="progress" class="screen game-screen"><button class="back-btn">← Casefile</button><div class="section-heading"><p class="eyebrow">EVIDENCE LOCKER</p><h2>Your Progress</h2><p>Stored only on this device.</p></div><div class="game-panel card" id="progressPanel"></div></section>
   </main>
 
-  <footer>
-    <span>Independent classroom revision resource · Not an official QCAA product</span>
-    <strong>Created by Mrs Knox</strong>
-  </footer>
-
+  <footer><span>Independent classroom revision resource · Not an official QCAA product</span><strong>Created by Mrs Knox</strong></footer>
   <script src="data/game-data.js"></script>
   <script src="app.js"></script>
 </body>

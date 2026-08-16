@@ -78,3 +78,63 @@ window.GAME_DATA = {
     ]
   }
 };
+
+// V2 additions: scaffolds, achievements and additional fictional Boss Battles.
+window.GAME_DATA.scaffolds = {
+  describe:['The law / policy / issue is...','A key feature is...','This means...','The relevant person, group or authority is...'],
+  explain:['This is significant because...','This operates by...','The effect of this law / process is...','This leads to...'],
+  nature:['The nature of the issue is...','The scope of the issue can be seen in...','This particularly affects...','The impact is significant because...'],
+  viewpoints:['One viewpoint is...','This viewpoint is held by...','The evidence supporting this view is...','A consequence of this viewpoint is...','A competing viewpoint is...','A limitation of this viewpoint is...'],
+  alternatives:['One legal alternative would be...','This would require...','This could improve outcomes by...','However, a limitation is...','Compared with the first option...'],
+  recommendation:['The best recommendation is...','The authority responsible should be...','This should occur through...','This is the strongest option because...','A legal / practical / social implication is...'],
+  criteria:['This option best achieves just and equitable outcomes because...','This supports the rule of law because...','This appropriately balances individual rights with the protection of society because...','On balance...']
+};
+window.GAME_DATA.bossBattles = [
+  window.GAME_DATA.bossBattle,
+  {
+    title:'The School Sport Protocol',
+    short:'Negligence, concussion, supervision and responsibility in junior sport.',
+    intro:'FICTIONAL CLASSROOM STIMULUS — A Queensland secondary school reviews its contact-sport procedures after several students report concussion symptoms. A proposal would require compulsory removal-from-play checks, documented return-to-play clearance and annual coach training for all school contact sports.',
+    stimuli:[
+      {id:1,heading:'Source 1 — Parent viewpoint',text:'A parent argues that children may not recognise the seriousness of concussion symptoms and that schools should adopt stronger mandatory safeguards.'},
+      {id:2,heading:'Source 2 — Coach viewpoint',text:'A volunteer coach supports safety but argues that complex mandatory procedures may be difficult for small schools and community programs to administer consistently.'},
+      {id:3,heading:'Source 3 — Negligence law reminder',text:'Negligence requires legal responsibility to be tested through duty of care, breach, causation and damage. An injury alone does not automatically establish negligence.'},
+      {id:4,heading:'Source 4 — Precaution proposal',text:'The proposed protocol would require removal from play after suspected concussion, written clearance before return, annual training and a central incident record.'}
+    ],
+    stages:[
+      {title:'Nature + Scope',instruction:'Determine the nature and scope of the legal issue involving safety and negligence in junior sport.',checks:['Identifies negligence/duty of care as the legal issue','Identifies young players, schools/coaches and families','Uses stimulus evidence','Explains why vulnerability or long-term harm makes the issue significant']},
+      {title:'Viewpoints',instruction:'Examine two viewpoints and explain a consequence of each.',checks:['Explains the stronger-protection viewpoint','Explains a consequence for players/schools','Explains the implementation-burden viewpoint','Explains a consequence of that viewpoint']},
+      {title:'Legal Alternatives',instruction:'Present two specific alternatives for responding to the issue.',checks:['Alternative 1 changes a rule/process clearly','Alternative 2 is genuinely different','Evaluates strengths/limitations','Compares using a legal criterion']},
+      {title:'Recommendation + Criteria',instruction:'Recommend the strongest response and justify it.',checks:['Clear recommendation','Identifies who would implement it','Uses fairness/protection/enforceability/responsiveness or another legal criterion','Discusses practical/legal implications']}
+    ],
+    modelHints:['Nature: the issue is how negligence and school safety responsibilities respond to foreseeable concussion risk.','Viewpoint: stronger mandatory safeguards may better protect vulnerable young players.','Competing viewpoint: overly complex requirements may burden schools and volunteers.','Alternative examples: mandatory statewide school-sport protocol; strengthened school-level procedures and training without legislative change.','A strong recommendation weighs protection against enforceability and practical implementation.']
+  },
+  {
+    title:'The Marketplace Message',
+    short:'Online contracting, acceptance, certainty and consumer dispute resolution.',
+    intro:'FICTIONAL CLASSROOM STIMULUS — A local online marketplace is used to buy and sell second-hand goods. Disputes have arisen where buyers and sellers use short messages, reaction icons and changing prices. A proposal would require the platform to introduce a standard “Confirm Agreement” step before payment.',
+    stimuli:[
+      {id:1,heading:'Source 1 — Buyer complaint',text:'A buyer says they reacted to a message about a $900 laptop but believed they were only acknowledging the message. The seller says a binding agreement had already been reached.'},
+      {id:2,heading:'Source 2 — Seller viewpoint',text:'A seller argues that online trade depends on quick communication and users should take responsibility for the messages and actions they send.'},
+      {id:3,heading:'Source 3 — Contract law reminder',text:'A valid contract requires agreement, intention, consideration and any required formalities. Acceptance must correspond with the offer and contractual intention must be established from the circumstances.'},
+      {id:4,heading:'Source 4 — Platform proposal',text:'The platform proposes a standard confirmation screen showing the item, price and parties before payment can proceed. Users must select “Confirm Agreement” or “Keep Negotiating”.'}
+    ],
+    stages:[
+      {title:'Nature + Scope',instruction:'Determine the nature and scope of the contract-law issue created by informal online communication.',checks:['Identifies uncertainty about contractual agreement/acceptance','Identifies buyers, sellers and platform','Uses multiple sources','Explains why unclear agreement can produce legal disputes']},
+      {title:'Viewpoints',instruction:'Examine two viewpoints about responsibility for online contracting.',checks:['Identifies certainty/protection viewpoint','Explains consequence','Identifies personal-responsibility/flexibility viewpoint','Explains consequence']},
+      {title:'Legal Alternatives',instruction:'Present two responses to reduce disputes about online agreement.',checks:['Specific legal/platform process','Second alternative differs','Strength/limitation of each','Comparison']},
+      {title:'Recommendation + Criteria',instruction:'Recommend the stronger option and justify it using legal criteria.',checks:['Specific recommendation','Responsible actor/process','Uses certainty, fairness, access to justice or enforceability','Explains implication']}
+    ],
+    modelHints:['Nature: informal digital communication can make agreement and acceptance harder to establish clearly.','Viewpoint for confirmation: a standard step improves certainty and reduces disputes.','Competing viewpoint: extra steps may reduce flexibility and users should remain responsible for clear communication.','Alternative examples: mandatory confirmation screen; clearer platform terms plus dispute-resolution pathway.','Evaluation should compare certainty and fairness against practicality and user responsibility.']
+  }
+];
+window.GAME_DATA.achievementList = [
+  {id:'first',name:'First File',desc:'Answer your first scored question correctly.'},
+  {id:'streak5',name:'On the Record',desc:'Reach a 5-answer correct streak.'},
+  {id:'recall8',name:'Rapid-Fire Counsel',desc:'Score at least 8/10 in Rapid Recall.'},
+  {id:'contract5',name:'Contract Specialist',desc:'Score at least 5 correct in Contract Builder.'},
+  {id:'negligence',name:'Negligence Detective',desc:'Complete every Negligence Lab scenario.'},
+  {id:'boss',name:'Boss Cleared',desc:'Complete any Boss Battle.'},
+  {id:'boss3',name:'Casefile Closer',desc:'Complete all three Boss Battles.'},
+  {id:'ready',name:'EA Ready',desc:'Reach 70%+ accuracy in four topics and clear a Boss Battle.'}
+];

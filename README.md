@@ -1,81 +1,54 @@
 # Legal Studies: Civil Casefile — Year 11 Unit 2
 
-A static GitHub Pages study game for **Queensland Year 11 Legal Studies Practice EA preparation**.
+A static GitHub Pages study game for Queensland Year 11 Legal Studies Practice EA preparation.
 
-## Version 1 includes
+## Version 2
 
-- **Rapid Recall** — 10 random questions from a 30-question bank, with misconception feedback and precise Legal Studies wording.
-- **Sort the File** — civil/criminal distinctions, ADR roles, and Describe/Analyse/Evaluate cognition.
-- **Contract Builder** — scenario-based validity, offer/acceptance, certainty, consideration and misrepresentation decisions.
-- **Negligence Lab** — duty, breach, causation/damage and contributory-negligence scenario checks.
-- **Boss Battle: The Repair Tribunal** — a clearly fictional unseen stimulus guiding students through nature/scope, viewpoints/consequences, legal alternatives, recommendation, criteria and implications.
-- **Evidence Locker** — browser-local XP, rank, streak and topic accuracy.
+V2 keeps the original Civil Casefile visual design and adds:
+
+- four difficulty levels: Rookie, Practitioner, Barrister and Justice
+- XP-based casefile progression with OPEN / LOCKED / CLEARED status stamps
+- lives and timed Rapid Recall at higher difficulty levels
+- achievement badges
+- a browser-local diagnostic that recommends the student's next revision mode
+- "I'm stuck — give me a legal move" sentence-starter scaffolds based on the class Legal Studies posters
+- three Boss Battles using clearly fictional unseen classroom stimuli
+- Boss Battle self-checks for nature/scope, viewpoints/consequences, legal alternatives, recommendation, legal criteria and implications
+- all progress stored in browser localStorage only
+
+## Files
+
+Keep these at the repository root:
+
+- `index.html`
+- `styles.css`
+- `app.js`
+- `README.md`
+- `SOURCE_MAP.md`
+- `data/game-data.js`
+
+## Updating the existing GitHub Pages site
+
+1. Open the repository on GitHub.
+2. Choose **Add file → Upload files**.
+3. Upload the V2 files, replacing the files with the same names.
+4. Keep the `data` folder structure so the final path remains `data/game-data.js`.
+5. Commit the changes to `main`.
+6. GitHub Pages will redeploy automatically from the existing Pages settings.
+7. If the old version remains visible briefly, hard refresh the browser after the deployment finishes.
 
 ## Curriculum and assessment alignment
 
-Built for the attached **Practice EA 2025**, a Unit 2 combination-response examination assessing comprehension, analysis and evaluation. The practice paper includes short responses on civil standard of proof, ADR, negligence, valid contracts and misrepresentation, followed by a stimulus-based extended response.
+Built to rehearse the content and cognition represented in the supplied Year 11 Unit 2 Practice EA and revision sources. The game includes civil law foundations, ADR, negligence, contracts, misrepresentation, ombudsman concepts, legal criteria and extended-response reasoning.
 
-The wider content base follows the supplied **QCAA Legal Studies 2025 v1.3 General senior syllabus (January 2026)** and the current Year 11 Unit 2 revision workbook/source set.
-
-The game deliberately rehearses this extended-response chain:
-
-**legal issue → law/process → nature + scope → viewpoint 1 + consequence → viewpoint 2 + consequence → legal alternatives → recommendation → legal criterion → implication**
-
-## GitHub Pages setup
-
-1. Create a new GitHub repository, e.g. `year11-legal-civil-casefile`.
-2. Upload the **contents** of this folder to the repository root:
-   - `index.html`
-   - `styles.css`
-   - `app.js`
-   - `data/game-data.js`
-3. Commit the files.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select `main` and `/ (root)`, then save.
-7. GitHub will provide the public Pages URL.
-
-No npm, build tools, database or student accounts are required.
-
-## Local testing
-
-You can open `index.html` directly because the data bank is loaded as a JavaScript file rather than fetched as JSON.
-
-## Editing content
-
-Question and scenario content lives in `data/game-data.js`.
-
-Each Rapid Recall question uses:
-
-```js
-{
-  id: 'rr31',
-  topic: 'contract',
-  prompt: 'Question text',
-  options: ['A','B','C','D'],
-  answer: 1,
-  explanation: 'Why the answer is correct.',
-  upgrade: 'The more precise Legal Studies wording.'
-}
-```
-
-`answer` is zero-based: `0` = first option, `1` = second, etc.
+The Boss Battles use fictional classroom stimuli so students practise transfer rather than memorising the assessment stimulus.
 
 ## Privacy
 
-Progress is stored only in the student's browser using `localStorage`.
+No login, database or analytics are used by this build. XP, achievements and diagnostic data are stored only in the student's browser using localStorage.
 
-Version 1 does not collect names, accounts, analytics or student responses.
+## Attribution
 
-## Source basis
+Independent classroom revision resource. Not an official QCAA product.
 
-- QCAA, *Legal Studies 2025 v1.3 General senior syllabus*, January 2026.
-- Parklands Christian College, *Practice EA 2025* and accompanying stimulus.
-- *Year 11 Legal Studies Practice EA Revision Workbook — Version 3*.
-- Year 11 Unit 2 civil law, contracts, negligence and ombudsman teaching resources supplied by Mrs Knox.
-
-QCAA materials remain © State of Queensland (QCAA) under the licence stated in the source documents. This game is an independent classroom study resource and is **not an official QCAA product**.
-
----
-
-**Created by Mrs Knox**
+Created by Mrs Knox.
